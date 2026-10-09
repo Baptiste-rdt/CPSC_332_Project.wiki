@@ -1,2 +1,2 @@
 Class Diagram
-![alt](./docs/class_diagram.png)
+![alt](docs/class_diagram.png)
